@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nhật ký du lịch</title>
+    <style>
+      /* Ôn tập CSS:
+         - linear-gradient: nền chuyển màu
+         - border-radius: bo góc
+         - hover: hiệu ứng khi rê chuột
+      */
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #00aeef, #ffffff, #f8bbd0);
+        padding: 20px;
+        color: #333;
+      }
+
+      h1 {
+        text-align: center;
+        color: #fff;
+        background-color: #0066a1; /* xanh dương đậm từ logo */
+        padding: 12px;
+        border-radius: 10px;
+      }
+
+      .btn {
+        margin: 10px;
+        padding: 10px 20px;
+        background-color: #6bc048; /* xanh lá từ logo */
+        color: #fff;
+        border: none;
+        cursor: pointer;
+        border-radius: 6px;
+        font-weight: bold;
+      }
+
+      .btn:hover {
+        background-color: #e91e63; /* hồng từ logo */
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        display: none; /* Ẩn mặc định */
+        background: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        background-color: #00aeef; /* xanh lam sáng */
+        color: white;
+      }
+
+      img {
+        width: 100px;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>NHẬT KÝ DU LỊCH CỦA TÔI</h1>
+
+    <div style="text-align: center">
+      <!-- Ôn tập: onclick gọi hàm showTable() trong JS -->
+      <button class="btn" onclick="showTable('jan')">Tháng 1</button>
+      <button class="btn" onclick="showTable('feb')">Tháng 2</button>
+    </div>
+
+    <!-- Bảng Tháng 1 (mẫu 1 dòng) -->
+    <table id="jan">
+      <thead>
+        <tr>
+          <th>STT</th>
+          <th>Ngày</th>
+          <th>Nhật ký</th>
+          <th>Ảnh</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- HS copy thêm <tr>...</tr> để phát triển -->
+        <tr>
+          <td>1</td>
+          <td>01/01/2025 🌤️</td>
+          <td>Ngày đầu năm, tôi du lịch Nha Trang đầy hứng khởi.<br/>Buffet sáng phong phú, rau củ tươi ngon, trình bày đẹp.</td>
+          <td>
+            <img
+              src="https://images.pexels.com/photos/2291344/pexels-photo-2291344.jpeg"
+              alt="Biển Nha Trang"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>03/01/2025 🌤️</td>
+          <td>Hai ngày sau, tôi đến Phú Yên biển xanh tuyệt đẹp. <br/>Bãi cát trắng mịn, núi xanh bao quanh thật yên bình.</td>
+          <td>
+            <img
+              class="beach"src="https://images.pexels.com/photos/27532726/pexels-photo-27532726.jpeg"
+              alt="Biển Phú Yên"
+            />
+          </td>
+        </tr>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>05/01/2025 🌤️</td>
+          <td>Ngày thứ 5, tôi đến Quy Nhơn biển xanh và yên bình.<br/>Thuyền thúng trên cát, sóng nhẹ vỗ bờ thật dịu dàng.</td>
+          <td>
+            <img
+              class="beach"src="https://images.pexels.com/photos/34008109/pexels-photo-34008109.jpeg"
+              alt="Biển Quy Nhơn"
+            />
+          </td>
+        </tr> 
+        <tr>
+          <td>4</td>
+          <td>07/01/2025 🌤️</td>
+          <td>Ngày 7 du lịch Quảng Ngãi, tôi ngắm đồng lúa vàng.<br/>Máy gặt reo vang, bao lúa xếp đầy bờ xanh.</td>
+          <td>
+            <img
+              src="https://images.pexels.com/photos/16296398/pexels-photo-16296398.jpeg"
+              alt="Cánh đồng Quảng Ngãi"
+            />
+          </td>
+        </tr> 
+        <tr>
+          <td>5</td>
+          <td>09/01/2025 🌤️</td>
+          <td>Du lịch Hội An, phố cổ sáng rực ánh đèn.<br/>Người đi dạo phố, thuyền trôi nhẹ giữa sông Hoài.</td>
+          <td>
+            <img
+              src="https://images.pexels.com/photos/92090/pexels-photo-92090.jpeg"
+              alt="Thuyền trên sông ở Hội An"
+            />
+          </td>
+        </tr> 
+      </tbody>
+    </table>
+
+    <!-- Bảng Tháng 2 (mẫu 1 dòng) -->
+    <table id="feb">
+      <thead>
+        <tr>
+          <th>STT</th>
+          <th>Ngày</th>
+          <th>Nhật ký</th>
+          <th>Ảnh</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>8 giờ sáng</td>
+          <td>Uống cà phê sáng, trò chuyện rộn ràng cùng bạn.<br/>Nụ cười vang lên, không khí trở nên thật ấm áp.</td>
+          <td>
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHxDgdksBfl9z4eGfASMgUhXucUkf1FFGlvg&s"
+              alt="Cafe sáng"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>10 giờ </td>
+          <td>Tham quan Đại Nội, ngắm nhìn công trình xưa uy nghi.<br/>Di tích lịch sử lưu giữ hồn cốt cố đô Huế.</td>
+          <td>
+            <img
+               src="https://image.vietgoing.com/destination/large/vietgoing_awy2103053798.webp"
+              alt="Đại Nội Huế"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>12 giờ trưa</td>
+          <td>Đi ăn bún bò, hương vị đậm đà khó quên.<br/>Tô nóng hổi, đầy thịt, rau thơm và nước lèo.</td>
+          <td>
+            <img
+              src="https://images.pexels.com/photos/2591594/pexels-photo-2591594.jpeg"
+              alt="Ăn trưa"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>3 giờ chiều</td>
+          <td>Tham quan chùa Thiên Mụ, ngắm nhìn tháp cổ rêu phong.<br/>Dòng Hương Giang lặng trôi, hoàng hôn phủ màu ấm áp.</td>
+          <td>
+            <img
+              src="https://tapchidongnama.vn/wp-content/uploads/2024/05/z5407241112687_81d9581d6dcc34e3992df1c2a9a38a2c.jpg"
+              alt="Chùa Thiên Mụ"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>7 giờ tối</td>
+          <td>Thưởng thức ca Huế, tiếng hát vang ngân sâu lắng.<br/>Trên dòng sông Hương, ánh đèn soi rực không gian.</td>
+          <td>
+            <img
+              src="https://phongnhatourist.com/wp-content/uploads/2020/12/ve-nghe-ca-hue-tren-song-huong.jpg"
+              alt="Ca Huế sông Hương"
+            />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <script>
+      /* Ôn tập JS:
+         - document.getElementById(): lấy phần tử
+         - style.display: thay đổi hiển thị
+      */
+      function showTable(month) {
+        document.getElementById("jan").style.display =
+          month === "jan" ? "table" : "none";
+        document.getElementById("feb").style.display =
+          month === "feb" ? "table" : "none";
+      }
+
+      // Mặc định hiển thị Tháng 1
+      window.onload = () => showTable("jan");
+    </script>
+  </body>
+</html>
